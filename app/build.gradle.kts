@@ -4,11 +4,7 @@ plugins {
 
 android {
     namespace = "com.mahasiswa.fragmentapp"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.mahasiswa.fragmentapp"
@@ -48,4 +44,5 @@ dependencies {
     implementation("androidx.navigation:navigation-ui-ktx:2.9.0")
     implementation("com.google.android.material:material:1.13.0")
     implementation("androidx.drawerlayout:drawerlayout:1.2.0")
+    implementation("com.github.bumptech.glide:glide:4.16.0")
 }
